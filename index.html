@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SetuLearn - Accessible Learning for Girls</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>SetuLearn</h1>
+      <p class="subtitle">Low-bandwidth study guides, scholarships, and practice for girls</p>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#saved-section">Saved</a>
+      <a href="#resources">Study Hub</a>
+      <a href="#opportunities">Scholarships</a>
+      <a href="#planner">Checklist</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+
+    <button id="lite-toggle" type="button" aria-pressed="false">
+      Lite Mode: OFF
+    </button>
+  </header>
+
+  <main class="container">
+    <section id="about" class="box">
+      <h2>Why SetuLearn?</h2>
+      <p>
+        Many girls face learning gaps due to slow internet connections, limited mobile data,
+        or scattered information about scholarships and study resources. SetuLearn provides
+        a fast, lightweight prototype focused on essential learning support.
+      </p>
+    </section>
+
+    <!-- Search Bar Section -->
+    <section id="search-box" class="box">
+      <h2>Search Guides &amp; Scholarships</h2>
+      <label for="search-input" class="sr-label">Type a keyword to search</label>
+      <input
+        id="search-input"
+        type="text"
+        placeholder="Search by topic, e.g., NCERT, Math, Scholarship, Coding..."
+      />
+    </section>
+
+    <!-- Saved Items Section -->
+    <section id="saved-section" class="box">
+      <div class="section-header-row">
+        <h2>Saved for Later</h2>
+        <div class="toolbar-actions no-print">
+          <button id="export-saved-btn" type="button" class="secondary-btn">
+            Export Saved (.txt)
+          </button>
+          <button id="print-summary-btn" type="button" class="secondary-btn">
+            Print Summary
+          </button>
+        </div>
+      </div>
+      <div id="saved-cards" class="card-grid"></div>
+    </section>
+
+    <!-- Selected Guide / Scholarship Details Box -->
+    <section id="detail-panel" class="box detail-box hidden">
+      <div class="detail-header">
+        <span id="detail-badge" class="badge"></span>
+        <button id="close-detail" type="button" class="close-btn no-print">Close</button>
+      </div>
+      <h2 id="detail-title"></h2>
+      <p id="detail-summary"></p>
+      <ul id="detail-points" class="detail-list"></ul>
+      <a id="detail-link" class="card-link" href="#" target="_blank" rel="noopener noreferrer">
+        Visit Official Site
+      </a>
+    </section>
+
+    <section id="resources" class="box">
+      <h2>Study Hub</h2>
+      <div id="resource-cards" class="card-grid"></div>
+    </section>
+
+    <section id="opportunities" class="box">
+      <h2>Scholarships &amp; Programs</h2>
+      <div id="filter-buttons" class="filter-bar no-print"></div>
+      <div id="opportunity-cards" class="card-grid"></div>
+    </section>
+
+    <!-- Offline Daily Study Checklist -->
+    <section id="planner" class="box">
+      <div class="section-header-row">
+        <h2>Daily Study Checklist</h2>
+        <div class="toolbar-actions no-print">
+          <button id="clear-completed-btn" type="button" class="secondary-btn">
+            Clear Completed
+          </button>
+          <button id="reset-tasks-btn" type="button" class="danger-outline-btn">
+            Reset All
+          </button>
+        </div>
+      </div>
+      <p class="helper-text">Add your daily study goals. Items stay saved in this browser.</p>
+      <form id="task-form" class="task-form no-print">
+        <input
+          id="task-input"
+          type="text"
+          placeholder="Example: Revise 1 science chapter or solve 5 math sums"
+          required
+        />
+        <button type="submit" class="primary-btn">Add Goal</button>
+      </form>
+      <ul id="task-list" class="task-list"></ul>
+    </section>
+
+    <section id="quiz" class="box">
+      <h2>Quick Self-Check Quiz</h2>
+      <div id="quiz-box"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>SetuLearn Prototype - Girls' Education Track</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
