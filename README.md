@@ -24,3 +24,6 @@ https://shiva-coder-2026.github.io/SetuLearn_Project/
 - `style.css` — Styling and Lite Mode support
 - `script.js` — Search, filtering, bookmarks, export, checklist, and quiz logic
 -
+
+## AI Assistance & Attribution
+Parts of the prototype code, UI scaffolding, and draft copy were generated with AI assistance, then reviewed, customized, and tested manually for the live demo and GitHub Pages deployment.
